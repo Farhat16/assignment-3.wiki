@@ -6,34 +6,35 @@
 
 A relational data base is a digital database who organization is based on the relational model of data as proposed by E.F CODE in 1970. This model organized data into one or more tables . 
 
-# Advantages 
+##   Advantages 
 
-# Ease of use 
+###  1 Ease of use 
        
               the revision of any information are table consisting of row and columns easier to use .
 
-# Flexibility 
+###  2 Flexibility 
 
 different tables from which information has to be linked and extracted can be easily manipulated by operators 
 such as project and join to give information in the form in which is desire .
 
-# Precision 
+###  3 Precision 
 
 the usage of relational algebra and relational calculus in the manipulation of the relations between the tables ensures that there is no ambiguity which may otherwise arise in establishing the linkages in a complicated network type database .
-###  data security. 
-###  data independence. 
-###  data manipulation language.
+###  4 data security. 
+###  5 data independence. 
+###  6 data manipulation language.
 
 # Disadvantages 
 
- ### performance 
+ ### 1 performance 
 
 a major constraint and  therefore disadvantage in the use of relational database system is machine performance 
 
-### Data complexity 
+### 2 Data complexity 
 
   data is an relational database resides in multiple tables which are linked to each other through shared key values.
-### Slow extraction of meaning from data.
+
+### 3 Slow extraction of meaning from data.
 
 if the data is naturally organized  
 
