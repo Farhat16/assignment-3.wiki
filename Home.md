@@ -1,5 +1,5 @@
 # Welcome to the assignment-3 wiki!
-# NAME # Farhat Shameer  rollno # 16
+ NAME  Farhat Shameer  rollno  16
 
 
 # Relational Database
@@ -10,7 +10,8 @@ A relational data base is a digital database who organization is based on the re
 
 # Ease of use 
        
-              the revision of any information are table consisting of row and columns easier to use 
+              the revision of any information are table consisting of row and columns easier to use .
+
 # Flexibility 
 
 different tables from which information has to be linked and extracted can be easily manipulated by operators 
@@ -19,9 +20,25 @@ such as project and join to give information in the form in which is desire .
 # Precision 
 
 the usage of relational algebra and relational calculus in the manipulation of the relations between the tables ensures that there is no ambiguity which may otherwise arise in establishing the linkages in a complicated network type database .
-# data security 
-# data independence 
-# data manipulation 
+###  data security. 
+###  data independence. 
+###  data manipulation language.
+
+# Disadvantages 
+
+ ### performance 
+
+a major constraint and  therefore disadvantage in the use of relational database system is machine performance 
+
+### Data complexity 
+
+  data is an relational database resides in multiple tables which are linked to each other through shared key values.
+### Slow extraction of meaning from data.
+
+if the data is naturally organized  
+
+
+
 
 
 
