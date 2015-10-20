@@ -25,7 +25,7 @@ the usage of relational algebra and relational calculus in the manipulation of t
 ###  6 data manipulation language.
 
 # Disadvantages 
-
+ 
  ### 1 performance 
 
 a major constraint and  therefore disadvantage in the use of relational database system is machine performance 
@@ -36,7 +36,34 @@ a major constraint and  therefore disadvantage in the use of relational database
 
 ### 3 Slow extraction of meaning from data.
 
-if the data is naturally organized  
+### 4 Data complexity 
+
+### 5 Developer Expertise 
+
+NON RELATIONAL DATABASE
+
+
+non relational database do not relay on the table key model endemic to RDBMS .In short specially data in the big data  world requires specially persistence and data manipulation techniques although these new styles of database offer some answers to your big data challenges .
+
+Advantages
+
+1  flexible data models 
+
+2 Big Data 
+
+3 Economical 
+
+4 Fast process 
+
+5 simple data model
+
+
+
+
+
+  
+
+
 
 
 
