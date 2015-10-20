@@ -80,7 +80,14 @@ in no SQL database queries are focused on collection of documents sometimes it a
 
 3 SQL Database examples my sql oracle; salite ; postgres and ms sql, no sql database examples monogo DB ,BIG tables ,Radis , RavidenDB, Cassandra Hbase , Neouj and couch DB .  
 
-4 FOR high transactional  based applicationas as it is more stable and promises the atomecity  as well as the integrity of data .while you can use no SQL for  
+4 FOR high transactional  based applicationas as it is more stable and promises the attomecity  as well as the integrity of data .while you can use no SQL for   transactions purpose . it is still not comparable and not enough in high load and for complex high transactional application .
+
+5 SQL performance is low where NO SQL performance is high 
+
+5 SQL reliability is high NO SQL reliability is low 
+
+6 SQL data processing is slow NO SQL data processing is high
+
 
 
 
