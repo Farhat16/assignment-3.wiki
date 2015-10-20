@@ -40,12 +40,12 @@ a major constraint and  therefore disadvantage in the use of relational database
 
 ### 5 Developer Expertise 
 
-NON RELATIONAL DATABASE
+# NON RELATIONAL DATABASE
 
 
 non relational database do not relay on the table key model endemic to RDBMS .In short specially data in the big data  world requires specially persistence and data manipulation techniques although these new styles of database offer some answers to your big data challenges .
 
-Advantages
+## Advantages
 
 1  flexible data models 
 
