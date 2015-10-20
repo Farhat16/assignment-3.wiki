@@ -71,9 +71,16 @@ non relational database do not relay on the table key model endemic to RDBMS .In
 
 6 lack of standardization 
 
-  
+# SQL VS non SQL   
 
+1 SQL database is primarily called as Relational database .whereas no SQL called as non relational or distributed database 
 
+2 SQL Database user SQL (Structured query language )for defining and manipulating the data which is very powerful.
+in no SQL database queries are focused on collection of documents sometimes it also called UNQL (unstructured query language )
+
+3 SQL Database examples my sql oracle; salite ; postgres and ms sql, no sql database examples monogo DB ,BIG tables ,Radis , RavidenDB, Cassandra Hbase , Neouj and couch DB .  
+
+4 FOR high transactional  based applicationas as it is more stable and promises the atomecity  as well as the integrity of data .while you can use no SQL for  
 
 
 
