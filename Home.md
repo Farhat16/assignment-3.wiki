@@ -2,7 +2,7 @@
  NAME  Farhat Shameer  rollno  16
 
 
-# Relational Database
+# Relational Database (SQL)
 
 A relational data base is a digital database who organization is based on the relational model of data as proposed by E.F CODE in 1970. This model organized data into one or more tables . 
 
@@ -40,7 +40,7 @@ a major constraint and  therefore disadvantage in the use of relational database
 
 ### 5 Developer Expertise 
 
-# NON RELATIONAL DATABASE
+# NON RELATIONAL DATABASE (NO SQL)
 
 
 non relational database do not relay on the table key model endemic to RDBMS .In short specially data in the big data  world requires specially persistence and data manipulation techniques although these new styles of database offer some answers to your big data challenges .
@@ -57,9 +57,19 @@ non relational database do not relay on the table key model endemic to RDBMS .In
 
 5 simple data model
 
+## Disadvantages 
 
+1  compromised consistency 
 
+2 compromised reliability 
 
+3 Use different Query languages then RDB ( big tables mongoDB couch DB )
+
+4 less security 
+
+5 lack of reporting tools 
+
+6 lack of standardization 
 
   
 
